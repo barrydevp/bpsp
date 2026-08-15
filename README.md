@@ -1,3 +1,5 @@
+
+
 Basic Publish Subscribe Protocol (BPSP)
 =================
 
@@ -20,7 +22,7 @@ $ bpsp_server
 
 ```
 
-The borker will listen on all available network interfaces on your machine.
+The broker will listen on all available network interfaces on your machine.
 Then use [bpsp cli tool](https://github.com/barrydevp/bpsp/tree/master/tools/README.md) to interacting with broker:
 
 ```
